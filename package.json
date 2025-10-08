@@ -1,0 +1,23 @@
+{
+  "name": "learning",
+  "version": "1.0.0",
+  "description": "project management application",
+  "keywords": [
+    "udemy",
+    "learning",
+    "backend",
+    "api",
+    "creation"
+  ],
+  "license": "ISC",
+  "author": "krunal",
+  "type": "commonjs",
+  "main": "index.js",
+  "tyoe": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
